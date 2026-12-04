@@ -379,10 +379,10 @@ import { showError } from '@nextcloud/dialogs'
             fetch(url).then(r => r.json()).then(function (serverResponse) {
                 if (!serverResponse.success) {
                     if (serverResponse.message) {
-                        showError(t('files_photospheres', 'An error occured while trying to read xmp-data: ') + serverResponse.message);
+                        showError(t('files_photospheres', 'An error occurred while trying to read xmp-data: ') + serverResponse.message);
                     }
                     else{
-                        showError(t('files_photospheres', 'An unknown error occured while trying to read xmp-data.'));
+                        showError(t('files_photospheres', 'An unknown error occurred while trying to read xmp-data.'));
                     }
                     PhotosphereViewerFunctions.showLoader(false);
                     callback(false, null);
@@ -405,7 +405,7 @@ import { showError } from '@nextcloud/dialogs'
                 callback(false, null);
             })
                 .fail(function (jqXHR, textStatus, errorThrown) {
-                    showError(t('files_photospheres', 'An error occured while trying to read xmp-data: ') + errorThrown);
+                    showError(t('files_photospheres', 'An error occurred while trying to read xmp-data: ') + errorThrown);
                     PhotosphereViewerFunctions.showLoader(false);
                 });
         },
