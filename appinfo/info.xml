@@ -7,7 +7,7 @@
     <description><![CDATA[
         Enables viewing of google photosphere images by
         integrating the photo-sphere-viewer.js component
-        into your nextcloud instance.
+        into your Nextcloud instance.
     ]]></description>
     <version>1.36.0</version>
     <licence>agpl</licence>
