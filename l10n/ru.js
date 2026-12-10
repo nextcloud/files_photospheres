@@ -3,8 +3,8 @@ OC.L10N.register(
     {
     "Photo Sphere Viewer" : "Просмотр сферических панорам",
     "Enables viewing of google photosphere images" : "Поддержка просмотра сферических панорам Google",
-    "Enables viewing of google photosphere images by\n        integrating the photo-sphere-viewer.js component\n        into your nextcloud instance." : "Позволяет просматривать сферические панорамы Google: компонент photo-sphere-viewer.js встраивается в ваш сервер Nextcloud.",
     "Your browser doesn't support WebGL/WebGL2. Please enable WebGL/WebGL2 support in the browser settings." : "Браузер не поддерживает WebGL/WebGL2. Включите поддержку WebGL/WebGL2 в параметрах браузера.",
+    "Enables viewing of google photosphere images by\n        integrating the photo-sphere-viewer.js component\n        into your nextcloud instance." : "Позволяет просматривать сферические панорамы Google: компонент photo-sphere-viewer.js встраивается в ваш сервер Nextcloud.",
     "An error occured while trying to read xmp-data: " : "Ошибка при чтении данных XMP: ",
     "An unknown error occured while trying to read xmp-data." : "Неизвестная ошибка при чтении данных XMP."
 },
